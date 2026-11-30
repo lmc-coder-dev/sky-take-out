@@ -56,4 +56,9 @@ public class DishController {
         dishService.deleteBatch(ids);
         return Result.success("删除成功");
     }
+
+    @ApiOperation("启售禁售分类")
+    public Result<String> update() {
+        return Result.success();
+    }
 }
