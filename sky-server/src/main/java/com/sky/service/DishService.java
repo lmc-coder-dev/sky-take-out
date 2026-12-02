@@ -27,4 +27,11 @@ public interface DishService {
      * @return
      */
     void deleteBatch(List<Long> ids);
+
+    /**
+     * 启售、停售分类
+     * @param status
+     * @param id
+     */
+    void startOrStop(Integer status, Long id);
 }

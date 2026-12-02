@@ -57,8 +57,16 @@ public class DishController {
         return Result.success("删除成功");
     }
 
+    /**
+     * 启售、停售分类
+     * @param status
+     * @param id
+     * @return
+     */
+    @PostMapping("/status/{status}")
     @ApiOperation("启售禁售分类")
-    public Result<String> update() {
-        return Result.success();
+    public Result<String> startOrStop(@PathVariable("status") Integer status, Long id) {
+        dishService.startOrStop(status,id);
+        return Result.success("修改成功");
     }
 }
